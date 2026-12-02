@@ -361,11 +361,11 @@ export const vehicles: Vehicle[] = [
       'Khoang cabin ba hàng ghế rộng rãi, vật liệu cao cấp cùng hàng loạt công nghệ tiện nghi và an toàn.',
     ],
     imageAlt: 'Xe Hyundai Palisade thế hệ mới màu xanh rêu, góc nghiêng phía trước',
-    seats: '7 chỗ',
+    seats: '7-8 chỗ',
     highlights: [
       { label: 'Phân khúc', value: 'SUV cỡ lớn' },
-      { label: 'Dẫn động', value: 'HTRAC*' },
-      { label: 'Số chỗ', value: '7 chỗ' },
+      { label: 'Động cơ', value: 'Hybrid' },
+      { label: 'Số chỗ', value: '7-8 chỗ' },
       { label: 'An toàn', value: 'SmartSense' },
     ],
     features: [
@@ -375,10 +375,9 @@ export const vehicles: Vehicle[] = [
       'Gói an toàn Hyundai SmartSense',
     ],
     versions: [
-      { name: 'Exclusive 7 chỗ', price: 1299_000_000 },
-      { name: 'Exclusive 6 chỗ', price: 1309_000_000 },
-      { name: 'Prestige 7 chỗ', price: 1399_000_000 },
-      { name: 'Prestige 6 chỗ', price: 1429_000_000 },
+      { name: 'Hybrid Prestige', price: 1_499_000_000 },
+      { name: 'Hybrid Calligraphy 8 chỗ', price: 1_689_000_000 },
+      { name: 'Hybrid Calligraphy 7 chỗ', price: 1_699_000_000 },
     ],
     featured: true,
     sourceUrl: `${OFFICIAL}/palisade`,
